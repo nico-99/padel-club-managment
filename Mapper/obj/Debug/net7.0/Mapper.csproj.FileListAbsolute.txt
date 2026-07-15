@@ -1,0 +1,15 @@
+C:\Users\nicol\OneDrive\Escritorio\UAI\LUG\TP\PadelClub\Mapper\bin\Debug\net7.0\Mapper.deps.json
+C:\Users\nicol\OneDrive\Escritorio\UAI\LUG\TP\PadelClub\Mapper\bin\Debug\net7.0\Mapper.dll
+C:\Users\nicol\OneDrive\Escritorio\UAI\LUG\TP\PadelClub\Mapper\bin\Debug\net7.0\Mapper.pdb
+C:\Users\nicol\OneDrive\Escritorio\UAI\LUG\TP\PadelClub\Mapper\bin\Debug\net7.0\Entity.dll
+C:\Users\nicol\OneDrive\Escritorio\UAI\LUG\TP\PadelClub\Mapper\bin\Debug\net7.0\Entity.pdb
+C:\Users\nicol\OneDrive\Escritorio\UAI\LUG\TP\PadelClub\Mapper\obj\Debug\net7.0\Mapper.csproj.AssemblyReference.cache
+C:\Users\nicol\OneDrive\Escritorio\UAI\LUG\TP\PadelClub\Mapper\obj\Debug\net7.0\Mapper.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\nicol\OneDrive\Escritorio\UAI\LUG\TP\PadelClub\Mapper\obj\Debug\net7.0\Mapper.AssemblyInfoInputs.cache
+C:\Users\nicol\OneDrive\Escritorio\UAI\LUG\TP\PadelClub\Mapper\obj\Debug\net7.0\Mapper.AssemblyInfo.cs
+C:\Users\nicol\OneDrive\Escritorio\UAI\LUG\TP\PadelClub\Mapper\obj\Debug\net7.0\Mapper.csproj.CoreCompileInputs.cache
+C:\Users\nicol\OneDrive\Escritorio\UAI\LUG\TP\PadelClub\Mapper\obj\Debug\net7.0\Mapper.csproj.CopyComplete
+C:\Users\nicol\OneDrive\Escritorio\UAI\LUG\TP\PadelClub\Mapper\obj\Debug\net7.0\Mapper.dll
+C:\Users\nicol\OneDrive\Escritorio\UAI\LUG\TP\PadelClub\Mapper\obj\Debug\net7.0\refint\Mapper.dll
+C:\Users\nicol\OneDrive\Escritorio\UAI\LUG\TP\PadelClub\Mapper\obj\Debug\net7.0\Mapper.pdb
+C:\Users\nicol\OneDrive\Escritorio\UAI\LUG\TP\PadelClub\Mapper\obj\Debug\net7.0\ref\Mapper.dll

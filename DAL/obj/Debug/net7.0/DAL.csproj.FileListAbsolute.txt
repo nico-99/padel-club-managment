@@ -1,0 +1,17 @@
+C:\Users\nicol\OneDrive\Escritorio\UAI\LUG\TP\PadelClub\DAL\bin\Debug\net7.0\DAL.deps.json
+C:\Users\nicol\OneDrive\Escritorio\UAI\LUG\TP\PadelClub\DAL\bin\Debug\net7.0\DAL.dll
+C:\Users\nicol\OneDrive\Escritorio\UAI\LUG\TP\PadelClub\DAL\bin\Debug\net7.0\DAL.pdb
+C:\Users\nicol\OneDrive\Escritorio\UAI\LUG\TP\PadelClub\DAL\bin\Debug\net7.0\Entity.dll
+C:\Users\nicol\OneDrive\Escritorio\UAI\LUG\TP\PadelClub\DAL\bin\Debug\net7.0\Mapper.dll
+C:\Users\nicol\OneDrive\Escritorio\UAI\LUG\TP\PadelClub\DAL\bin\Debug\net7.0\Entity.pdb
+C:\Users\nicol\OneDrive\Escritorio\UAI\LUG\TP\PadelClub\DAL\bin\Debug\net7.0\Mapper.pdb
+C:\Users\nicol\OneDrive\Escritorio\UAI\LUG\TP\PadelClub\DAL\obj\Debug\net7.0\DAL.csproj.AssemblyReference.cache
+C:\Users\nicol\OneDrive\Escritorio\UAI\LUG\TP\PadelClub\DAL\obj\Debug\net7.0\DAL.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\nicol\OneDrive\Escritorio\UAI\LUG\TP\PadelClub\DAL\obj\Debug\net7.0\DAL.AssemblyInfoInputs.cache
+C:\Users\nicol\OneDrive\Escritorio\UAI\LUG\TP\PadelClub\DAL\obj\Debug\net7.0\DAL.AssemblyInfo.cs
+C:\Users\nicol\OneDrive\Escritorio\UAI\LUG\TP\PadelClub\DAL\obj\Debug\net7.0\DAL.csproj.CoreCompileInputs.cache
+C:\Users\nicol\OneDrive\Escritorio\UAI\LUG\TP\PadelClub\DAL\obj\Debug\net7.0\DAL.csproj.CopyComplete
+C:\Users\nicol\OneDrive\Escritorio\UAI\LUG\TP\PadelClub\DAL\obj\Debug\net7.0\DAL.dll
+C:\Users\nicol\OneDrive\Escritorio\UAI\LUG\TP\PadelClub\DAL\obj\Debug\net7.0\refint\DAL.dll
+C:\Users\nicol\OneDrive\Escritorio\UAI\LUG\TP\PadelClub\DAL\obj\Debug\net7.0\DAL.pdb
+C:\Users\nicol\OneDrive\Escritorio\UAI\LUG\TP\PadelClub\DAL\obj\Debug\net7.0\ref\DAL.dll
